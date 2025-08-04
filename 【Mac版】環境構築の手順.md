@@ -1,4 +1,4 @@
-# 【Mac 版】環境構築
+# 【Mac 版】環境構築の手順
 
 ## はじめに
 
@@ -100,7 +100,7 @@ VSCode を開き、[公式サイト](https://learn.microsoft.com/ja-jp/power-pag
 > /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 > ```
 >
-> 場合によっては最後に、インストーラが`Run these two commands in your terminal to add Homebrew to your PATH:`と言ってくるので、その下の 2 行を実行する。  
+> 場合によっては最後に、インストーラが`Run these two commands in your terminal to add Homebrew to your PATH:`と言ってくるので、その下の 2 行をコピーし、ターミナルに打ち込んで [Enter]。  
 > (ない場合は気にしなくてよい。)
 >
 > ```shell
@@ -111,7 +111,7 @@ VSCode を開き、[公式サイト](https://learn.microsoft.com/ja-jp/power-pag
 
 #### 5. Homebrew で GitHub CLI をインストールする
 
-ターミナルで下記を実行する。
+以下をターミナルに打ち込んで [Enter]。
 
 ```shell
 brew install gh
