@@ -18,6 +18,14 @@
 
 [参考サイト](https://www.javadrive.jp/vscode/install/index1.html)の「Visual Studio Code をダウンロードする」と「Visual Studio Code をインストールする」の項を参考にインストールする。
 
+#### コマンドラインで済ませたい人向け
+
+Windows 11では、[winget (Windows Package Manager)](https://learn.microsoft.com/windows/package-manager/)がプリインストールされている。以下をターミナルに打ち込んで[Enter]すると、wingetでVSCodeをインストールできる。ダイアログが開くので「はい」をクリック。
+
+```powershell
+winget install --id Microsoft.VisualStudioCode --source winget
+```
+
 ### 2. WSL2 をインストールする
 
 参考: [2.(Windows のみ)WSL2 をインストールする](<https://github.com/philip82148/env-setup/blob/main/環境構築の手順/2.(Windowsのみ)WSL2をインストールする.md>)
@@ -36,7 +44,7 @@
 >    いくつかインストールしてよいかを聞くダイアログが開くので「はい」をクリック。
 >    インストールは数分かかる。
 >
-> ```shell
+> ```powershell
 > wsl --install -d Ubuntu-22.04
 > ```
 >
